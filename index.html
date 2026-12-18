@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>~UNKNOWN | Gaming Zone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="loader">
+    <div class="loader-logo">~UNKNOWN</div>
+    <div class="loader-bar"></div>
+    <p>LOADING GAMING WORLD...</p>
+  </div>
+
+  <header>
+    <a href="#home" class="logo">~UNKNOWN<span>.</span></a>
+
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#games">Games</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="tag">WELCOME TO THE GAMING WORLD</p>
+        <h1>PLAY HARD.<br><span>WIN BIG.</span></h1>
+        <p class="hero-text">
+          Explore your favourite games and build your gaming profile.
+        </p>
+        <a href="#games" class="main-btn">EXPLORE GAMES ↗</a>
+      </div>
+      <div class="hero-art">
+        <div class="hero-circle">UNKNOWN</div>
+        <div class="hero-icon">🎮</div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="stat-box">
+        <h2 id="totalGames">6</h2>
+        <p>GAMES</p>
+      </div>
+      <div class="stat-box">
+        <h2 id="totalFavs">0</h2>
+        <p>FAVOURITES</p>
+      </div>
+      <div class="stat-box">
+        <h2>24/7</h2>
+        <p>GAMING</p>
+      </div>
+    </section>
+
+    <section class="section" id="games">
+      <div class="section-heading">
+        <div>
+          <p class="tag">YOUR GAMING COLLECTION</p>
+          <h2>EXPLORE <span>GAMES</span></h2>
+        </div>
+      </div>
+
+      <div class="game-tools">
+        <input type="text" id="searchInput" placeholder="Search your game...">
+        <div class="filters">
+          <button class="filter active" data-category="all">All</button>
+          <button class="filter" data-category="battle">Battle</button>
+          <button class="filter" data-category="action">Action</button>
+          <button class="filter" data-category="adventure">Adventure</button>
+        </div>
+      </div>
+
+      <div class="game-grid" id="gameGrid">
+        <article class="game-card" data-name="PUBG Mobile" data-category="battle">
+          <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/578080/header.jpg" alt="PUBG Mobile">
+          <div class="game-info">
+            <span class="game-type">BATTLE ROYALE</span>
+            <h3>PUBG Mobile</h3>
+            <button class="fav-btn" data-game="PUBG Mobile">♡ Add Favourite</button>
+          </div>
+        </article>
+
+        <article class="game-card" data-name="Free Fire" data-category="battle">
+          <img src="https://wallpapercave.com/wp/wp7781100.jpg" alt="Free Fire">
+          <div class="game-info">
+            <span class="game-type">BATTLE ROYALE</span>
+            <h3>Free Fire</h3>
+            <button class="fav-btn" data-game="Free Fire">♡ Add Favourite</button>
+          </div>
+        </article>
+
+        <article class="game-card" data-name="Minecraft" data-category="adventure">
+          <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1672970/header.jpg" alt="Minecraft">
+          <div class="game-info">
+            <span class="game-type">ADVENTURE</span>
+            <h3>Minecraft</h3>
+            <button class="fav-btn" data-game="Minecraft">♡ Add Favourite</button>
+          </div>
+        </article>
+
+        <article class="game-card" data-name="Valorant" data-category="battle">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800" alt="Valorant">
+          <div class="game-info">
+            <span class="game-type">FPS</span>
+            <h3>Valorant</h3>
+            <button class="fav-btn" data-game="Valorant">♡ Add Favourite</button>
+          </div>
+        </article>
+
+        <article class="game-card" data-name="GTA V" data-category="action">
+          <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg" alt="GTA V">
+          <div class="game-info">
+            <span class="game-type">ACTION</span>
+            <h3>GTA V</h3>
+            <button class="fav-btn" data-game="GTA V">♡ Add Favourite</button>
+          </div>
+        </article>
+
+        <article class="game-card" data-name="Fortnite" data-category="battle">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800" alt="Fortnite">
+          <div class="game-info">
+            <span class="game-type">BATTLE ROYALE</span>
+            <h3>Fortnite</h3>
+            <button class="fav-btn" data-game="Fortnite">♡ Add Favourite</button>
+          </div>
+        </article>
+      </div>
+      <p id="noGames" class="empty-message" hidden>No games found!</p>
+    </section>
+
+    <section class="dashboard section" id="dashboard">
+      <div class="section-heading">
+        <div>
+          <p class="tag">YOUR PERSONAL SPACE</p>
+          <h2>GAMING <span>DASHBOARD</span></h2>
+        </div>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="profile-card">
+          <div class="profile-avatar" id="avatar">G</div>
+          <p class="tag">GAMER PROFILE</p>
+          <h2 id="profileName">Guest Gamer</h2>
+          <p id="profileUsername">@gamer</p>
+          <p id="profileBio" class="bio">Welcome to my gaming profile!</p>
+          <button class="main-btn edit-btn" id="editProfileBtn">EDIT PROFILE</button>
+        </div>
+
+        <div class="dashboard-info">
+          <div class="info-card">
+            <p>FAVOURITE GAMES</p>
+            <h2 id="dashboardFavCount">0</h2>
+          </div>
+          <div class="info-card">
+            <p>PROFILE STATUS</p>
+            <h2 class="online">ONLINE</h2>
+          </div>
+          <div class="favourite-panel">
+            <h3>MY FAVOURITE GAMES</h3>
+            <div id="favouriteList" class="favourite-list">
+              <p class="empty-message">No favourite games yet. Add some!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <p class="tag">ABOUT US</p>
+      <h2>WELCOME TO <span>~UNKNOWN</span></h2>
+      <p>
+        ~UNKNOWN Gaming Zone is your personal gaming space.
+        Discover games, save favourites and customize your profile.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#home" class="logo">~UNKNOWN<span>.</span></a>
+    <p>© 2026 ~UNKNOWN Gaming Zone. All rights reserved.</p>
+  </footer>
+
+  <!-- Profile Edit Modal -->
+  <div class="modal" id="profileModal">
+    <div class="modal-box">
+      <button class="close-btn" id="closeModal">×</button>
+      <p class="tag">CUSTOMIZE YOUR PROFILE</p>
+      <h2>EDIT <span>PROFILE</span></h2>
+
+      <label for="nameInput">Your Name</label>
+      <input id="nameInput" type="text" maxlength="30" placeholder="Enter your name">
+
+      <label for="usernameInput">Username</label>
+      <input id="usernameInput" type="text" maxlength="20" placeholder="Enter username">
+
+      <label for="bioInput">Bio</label>
+      <textarea id="bioInput" maxlength="120" placeholder="Write something about yourself"></textarea>
+
+      <button class="main-btn save-btn" id="saveProfileBtn">SAVE PROFILE</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
